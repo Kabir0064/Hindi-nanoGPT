@@ -1,1 +1,4 @@
 data/hindi/input.txt
+data/hindi/input.txt
+data/*.bin
+out-hindi-large/
